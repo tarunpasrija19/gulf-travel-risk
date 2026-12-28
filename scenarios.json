@@ -1,0 +1,26 @@
+{
+  "start": "2026-12-28",
+  "days": 90,
+  "sample_size": 40,
+  "fields": ["closure", "leg_cancelled", "cancelled_in_sample", "inbound_delay_minutes", "new_advisory"],
+  "baseline": [0, 0, 1, 15, 0],
+  "scenarios": {
+    "Routine pressure": [
+      [4, 5, [0, 0, 2, 40, 0]],
+      [63, 63, [0, 0, 2, 45, 0]]
+    ],
+    "Rolling disruption": [
+      [16, 17, [0, 0, 4, 30, 0]],
+      [18, 19, [0, 0, 6, 70, 0]],
+      [20, 21, [0, 0, 3, 20, 0]],
+      [53, 53, [0, 0, 2, 25, 1]]
+    ],
+    "Regional suspension": [
+      [34, 34, [0, 0, 3, 35, 1]],
+      [35, 36, [1, 1, 35, 0, 0]],
+      [37, 37, [0, 1, 12, 65, 0]],
+      [38, 40, [0, 0, 7, 75, 0]],
+      [41, 43, [0, 0, 5, 35, 0]]
+    ]
+  }
+}
