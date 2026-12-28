@@ -40,3 +40,23 @@ class TransitTests(unittest.TestCase):
 
     def test_sensitivity(self):
         self.assertEqual(evaluate([0, 0, 4, 45, 0], 40, 15)[0], "REVIEW")
+
+    def test_escalation_periods(self):
+        from timeline import episodes
+        rows = list(replay(load()))
+        periods = list(episodes(rows))
+        self.assertEqual(sum(p[3] for p in periods), 16)
+        self.assertEqual(sum(p[3] for p in periods if p[4] == "HOLD"), 8)
+        self.assertEqual(periods[0][1:4], ("2027-02-28", "2027-02-28", 1))
+        self.assertEqual(periods[-1][1:4], ("2027-02-06", "2027-02-08", 3))
+
+    def test_quiet_day_breaks_period(self):
+        from timeline import episodes
+        rows = [["A", day, state, reasons] for day, state, reasons in
+                [("01", "REVIEW", "I3"), ("02", "MONITOR", ""),
+                 ("03", "REVIEW", "I3")]]
+        self.assertEqual([p[3] for p in episodes(rows)], [1, 1])
+
+    def test_published_timeline(self):
+        from timeline import render
+        self.assertEqual(render(), (ROOT / "TIMELINE.md").read_text(encoding="utf-8"))
