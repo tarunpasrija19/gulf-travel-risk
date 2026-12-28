@@ -6,7 +6,7 @@ An Indian business traveller has a single ticket from Hyderabad via Dubai to Lon
 
 **Decision in the base case** — Keep a changeable booking and identify an alternate connection outside the affected airspace. Confirm both legs with the carrier before departure. Place an immediate hold on a confirmed suspension or cancellation. Verify transit eligibility, connections, capacity and cost before accepting a substitute routing.
 
-[12 graded references](sources.md) · [Scenario inputs](scenarios.json) · [Decision logic](risk.py) · [270 daily decisions](replay.csv)
+[India–Dubai–US transit brief](transit-brief.md) · [12 graded references](sources.md) · [Scenario inputs](scenarios.json) · [Decision logic](risk.py) · [270 daily decisions](replay.csv)
 
 ## Judgement over 90 days
 

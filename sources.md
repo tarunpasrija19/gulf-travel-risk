@@ -20,3 +20,15 @@ Reviewed 28 December 2026 for HYD–DXB–LHR. Twelve public references from ten
 ## Resolving disagreement
 
 Use the latest operating notice for the booked leg to decide boarding status. Retain a separate security escalation even if flights resume. Record publisher, observation time in UTC, affected leg and expiry. Merge repeated coverage of one event. S08–S10 may corroborate one development but count as one change. S01 and S06 describe different dates. Never sum the grades or turn them into probabilities.
+
+## Separate check on the information
+
+Source fitness above and confidence in the claim answer different questions. Here, **direct** means that the cited publisher reports a fact within its remit, **corroborated** requires another source supporting the narrower claim, and **unverified** means the evidence needed to act is absent.
+
+| References | Claim evaluated | Information judgement |
+|---|---|---|
+| S01, S07, S11, S12 | March operations experienced a material shock | Corroborated across operational, consular and traffic records. The precise route impact remains unverified. |
+| S02, S06 | Recovery permitted more traffic later in 2026 | Corroborated direction of recovery. Actual December passenger totals remain unverified in this set. |
+| S03 | Geographic scope of the regional operator bulletin | Direct for scope only. A passenger-level restriction cannot be inferred. |
+| S04, S05 | Emirates published onward acceptance and transfer guidance | Direct for those procedures. Entitlement for an unprovided booking is unverified. |
+| S08, S09, S10 | Regional volatility warrants monitoring | Corroborated as a concern, with different national audiences. A closure on the proposed date is unverified. |
