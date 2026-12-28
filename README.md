@@ -55,3 +55,7 @@ python -m unittest -v
 On day 63 in the routine case, two of forty flights are cancelled and the inbound flight is 45 minutes late. A 5% trigger adds a hold. At 15%, five review days disappear across the other two cases while their hold counts stay unchanged. The 10% choice balances those two operational costs in this sample. Validation would require a timestamped historical schedule and actual missed connections.
 
 The [input](scenarios.json) uses one-based inclusive day ranges. Unlisted days inherit the baseline. Generate a separate CSV with `python risk.py --csv trial.csv`. For a real briefing, refresh all rolling sources, especially S03 before its expiry inside the horizon.
+
+## Reviewer exercise
+
+[Would you hold a connection?](REVIEW.md) Follow the evidence, challenge one assumption and document your decision.
